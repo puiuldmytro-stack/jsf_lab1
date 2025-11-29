@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Туристичний сайт</title>
+    <!-- Bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Туристичний сайт</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Головна</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Тури</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Про нас</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Контакти</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4">Відкрийте для себе світ</h1>
+            <p class="lead">Найкращі туристичні напрямки для вашого незабутнього відпочинку</p>
+            <a href="#tours" class="btn btn-primary btn-lg">Переглянути тури</a>
+        </div>
+    </section>
+
+    <section id="tours" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Популярні напрямки</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="img/2.jpg" class="card-img-top" alt="Гори">
+                        <div class="card-body">
+                            <h5 class="card-title">Гірські походи</h5>
+                            <p class="card-text">Неймовірні гірські маршрути для любителів активного відпочинку.</p>
+                            <a href="#" class="btn btn-outline-primary">Детальніше</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="img/3.jpg" class="card-img-top" alt="Пляж">
+                        <div class="card-body">
+                            <h5 class="card-title">Пляжний відпочинок</h5>
+                            <p class="card-text">Райські пляжі з білим піском та кришталево чистою водою.</p>
+                            <a href="#" class="btn btn-outline-primary">Детальніше</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <img src="img/4.jpg" class="card-img-top" alt="Місто">
+                        <div class="card-body">
+                            <h5 class="card-title">Міські тури</h5>
+                            <p class="card-text">Екскурсії найкрасивішими містами світу з багатою історією.</p>
+                            <a href="#" class="btn btn-outline-primary">Детальніше</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Зв'яжіться з нами</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="firstName" class="form-label">Ім'я</label>
+                                <input type="text" class="form-control" id="firstName" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="lastName" class="form-label">Прізвище</label>
+                                <input type="text" class="form-control" id="lastName" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Електронна пошта</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Повідомлення</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="newsletter">
+                            <label class="form-check-label" for="newsletter">Підписатися на розсилку</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Надіслати</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Туристичний сайт</h5>
+                    <p>Ми пропонуємо найкращі туристичні напрямки по всьому світу.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5>Посилання</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">Головна</a></li>
+                        <li><a href="#" class="text-white">Тури</a></li>
+                        <li><a href="#" class="text-white">Про нас</a></li>
+                        <li><a href="#" class="text-white">Контакти</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Контакти</h5>
+                    <address>
+                        вул. Прикладна, 123<br>
+                        Київ, Україна<br>
+                        <a href="tel:+380123456789" class="text-white">+38 (012) 345-67-89</a><br>
+                        <a href="mailto:info@example.com" class="text-white">info@example.com</a>
+                    </address>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 Туристичний сайт. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
